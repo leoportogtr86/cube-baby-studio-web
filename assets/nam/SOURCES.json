@@ -1,0 +1,20 @@
+{
+  "repo": "tone-3000/neural-amp-modeler-wasm",
+  "commit": "c907574c20216c33892142809f854f75f746ee23",
+  "coreRepo": "sdatkinson/NeuralAmpModelerCore",
+  "coreCommit": "1f42f88535884450104b8711d7595019afa0495b",
+  "Dependencies/AudioDSPTools": "0827c6c2fc0deced568536142ea86f189e0b98a1",
+  "Dependencies/eigen": "bc3b39870ecb690a623a3f49149a358b95c5781d",
+  "package": "neural-amp-modeler-wasm@3.3.0",
+  "files": {
+    "nam-engine.wasm": "a477f51681c26eb27a791b18447010481bd4ceb5cee65fce0376772f2d5f4c81",
+    "nam-worklet.js": "999c8d50e0216d44b7fa6afba8e8394e236992f88f8d4228880cf67f0687ef32",
+    "index.js": "ddf4966382d0096b34f7b908b3ba56b9a1c86314f57bf2b8508d8dffb05881cc",
+    "index.js.map": "b39489bb93d4884abaf1f7c2a44a95cf6b4ebe77dccddd6df66b2958a3aa6950"
+  },
+  "sourceUrls": {
+    "eigen": "https://gitlab.com/libeigen/eigen/-/tree/bc3b39870ecb690a623a3f49149a358b95c5781d",
+    "AudioDSPTools": "https://github.com/sdatkinson/AudioDSPTools/tree/0827c6c2fc0deced568536142ea86f189e0b98a1",
+    "nlohmann": "https://github.com/nlohmann/json/tree/v3.12.0"
+  }
+}

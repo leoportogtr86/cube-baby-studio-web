@@ -1,0 +1,58 @@
+[
+  {
+    "file": "instrument-serif.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/instrumentserif/InstrumentSerif-Regular.ttf",
+    "commit": "5026800714d07231937d92eb4cceabf06e05d74e",
+    "sourcePath": "ofl/instrumentserif/InstrumentSerif-Regular.ttf",
+    "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88",
+    "license": "SIL Open Font License 1.1"
+  },
+  {
+    "file": "instrument-serif-italic.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/instrumentserif/InstrumentSerif-Italic.ttf",
+    "commit": "5026800714d07231937d92eb4cceabf06e05d74e",
+    "sourcePath": "ofl/instrumentserif/InstrumentSerif-Italic.ttf",
+    "sha256": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385",
+    "license": "SIL Open Font License 1.1"
+  },
+  {
+    "file": "dm-sans.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/dmsans/DMSans%5Bopsz%2Cwght%5D.ttf",
+    "commit": "5026800714d07231937d92eb4cceabf06e05d74e",
+    "sourcePath": "ofl/dmsans/DMSans[opsz,wght].ttf",
+    "sha256": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+    "license": "SIL Open Font License 1.1"
+  },
+  {
+    "file": "caveat.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/caveat/Caveat%5Bwght%5D.ttf",
+    "commit": "5026800714d07231937d92eb4cceabf06e05d74e",
+    "sourcePath": "ofl/caveat/Caveat[wght].ttf",
+    "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+    "license": "SIL Open Font License 1.1"
+  },
+  {
+    "file": "InstrumentSerif-OFL.txt",
+    "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/instrumentserif/OFL.txt",
+    "commit": "5026800714d07231937d92eb4cceabf06e05d74e",
+    "sourcePath": "ofl/instrumentserif/OFL.txt",
+    "sha256": "129ed7618959716959f2941fdd5b49e0ad6e6c1d78726761786a00253d865521",
+    "license": "SIL Open Font License 1.1"
+  },
+  {
+    "file": "DMSans-OFL.txt",
+    "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/dmsans/OFL.txt",
+    "commit": "5026800714d07231937d92eb4cceabf06e05d74e",
+    "sourcePath": "ofl/dmsans/OFL.txt",
+    "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+    "license": "SIL Open Font License 1.1"
+  },
+  {
+    "file": "Caveat-OFL.txt",
+    "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/caveat/OFL.txt",
+    "commit": "5026800714d07231937d92eb4cceabf06e05d74e",
+    "sourcePath": "ofl/caveat/OFL.txt",
+    "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
+    "license": "SIL Open Font License 1.1"
+  }
+]

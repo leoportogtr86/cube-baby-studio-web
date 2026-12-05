@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f1e8">
+  <meta name="description" content="Editor de timbres Cube Baby com biblioteca local, simulador e leituras USB-MIDI.">
+  <title>Cube Baby Studio · Web</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="preload" href="./assets/fonts/instrument-serif.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="./assets/fonts/dm-sans.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./src/styles.css">
+  <script type="module" src="./src/app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <aside class="sidebar">
+    <a class="brand" href="#editor"><svg viewBox="0 0 40 44" aria-hidden="true"><path d="M20 2 38 12v20L20 42 2 32V12Zm0 20 18-10M20 22 2 12m18 10v20"/></svg><span>cube baby<small>— STUDIO —</small></span></a>
+    <nav aria-label="Áreas do Studio">
+      <a href="#editor" data-page="editor">Editor</a>
+      <a href="#library" data-page="library">Biblioteca</a>
+      <a href="#nam" data-page="nam">NAM Studio</a>
+      <a href="#ir" data-page="ir">IR Studio</a>
+      <a href="#midi" data-page="midi">MIDI Lab</a>
+      <a href="#settings" data-page="settings">Ajustes</a>
+    </nav>
+    <div class="sidebar-bottom"><div id="sidebar-art"></div><p class="sidebar-note">Versão web · USB + NAM</p></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div>Seu estúdio <span>/</span> <strong id="page-name">Editor</strong></div><div class="actions"><span id="mode" class="mode">Simulador</span><button id="connect" class="primary">Conectar USB</button></div></header>
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+    <main id="main" tabindex="-1"></main>
+    <footer><span id="connection-state">Simulador · nenhuma conexão com o pedal.</span><span>Envio RAM opcional. Presets não são gravados no pedal.</span></footer>
+  </div>
+  <dialog id="save-dialog">
+    <form id="save-form"><h2>Salvar timbre</h2><p>Guarde o rascunho na biblioteca deste navegador.</p><label>Nome<input name="name" required data-max-graphemes="120" autocomplete="off"></label><label>Categoria<input name="category" data-max-graphemes="80" value="Sem categoria"></label><label>Anotações<textarea name="notes" data-max-graphemes="10000" rows="3"></textarea></label><div class="actions"><button type="button" data-close>Cancelar</button><button class="primary">Salvar timbre</button></div></form>
+  </dialog>
+  <dialog id="usb-dialog"><h2>Conectar via USB</h2><p>A conexão começa com identificação e leitura. Envio temporário é ativado separadamente no Editor. Conecte o pedal com um cabo USB de dados.</p><p id="midi-support"></p><button id="grant-midi">Permitir acesso MIDI e SysEx</button><div id="ports" hidden><label>Entrada MIDI<select id="midi-input"></select></label><label>Saída MIDI<select id="midi-output"></select></label><p>Confira as duas portas. Na unidade observada: USB2.0 Device · SmartlinkTechnology.</p><button id="refresh-ports">Atualizar portas</button></div><div class="actions dialog-actions"><button data-close>Fechar</button><button id="open-session" class="primary" disabled>Identificar e ler banco</button></div></dialog>
+  <dialog id="confirm-dialog"><h2 id="confirm-title">Confirmar</h2><p id="confirm-copy"></p><div class="actions"><button data-close>Cancelar</button><button id="confirm-action" class="primary">Continuar</button></div></dialog>
+  <noscript>Ative JavaScript para usar o editor. Nenhum dado é enviado ao pedal sem conexão explícita.</noscript>
+</body>
+</html>
