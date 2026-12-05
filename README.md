@@ -1,5 +1,7 @@
 # Cube Baby Studio Web
 
+**Site no GitHub Pages:** [Abrir Cube Baby Studio Web](https://leoportogtr86.github.io/cube-baby-studio-web/)
+
 Versão web 0.3.0: editor artístico, biblioteca local, IR Studio, MIDI Lab, NAM Studio e conexão USB com leituras e envio temporário opcional. O app macOS permanece independente. Não há gravação persistente ou firmware na web.
 
 ## Executar localmente
